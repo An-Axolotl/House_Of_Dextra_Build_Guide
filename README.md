@@ -1,4 +1,4 @@
-# 🏡 House of Dextra 🦾
+# House of Dextra 🦾
 
 ![House of Dextra](header.png)
 
