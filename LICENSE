@@ -1,0 +1,48 @@
+House of Dextra Non-Commercial License with Citation Requirement
+
+Copyright (c) 2025 Kehlani Fay and the House of Dextra authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software, hardware designs, and associated documentation files (the
+"Work"), to use, copy, modify, merge, publish, and distribute the Work for
+Non-Commercial purposes only, subject to the following conditions:
+
+1. Non-Commercial use only. "Non-Commercial" means not primarily intended for
+   or directed toward commercial advantage or monetary compensation. Academic
+   research, teaching, and personal projects are Non-Commercial. Selling the
+   Work or a derivative of it, or using either in a commercial product or paid
+   service, is not permitted without prior written permission from the
+   copyright holders.
+
+2. Citation requirement. Any publication, including papers, preprints, theses,
+   technical reports and presentations, that reports results obtained using
+   this Work or a derivative of it must acknowledge that use and cite:
+
+   Fay, K., Djapri, D., Zorin, A., Clinton, J., El Lahib, A., Su, H.,
+   Tolley, M. T., Yi, S., and Wang, X. "House of Dextra: Cross Embodied
+   Co-Design for Dexterous Hands." arXiv preprint, December 2025.
+
+3. Notice. The above copyright notice and this license shall be included in
+   all copies or substantial portions of the Work, and these conditions apply
+   to derivatives of the Work.
+
+THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE WORK OR THE USE OR OTHER DEALINGS IN THE
+WORK.
+
+------------------------------------------------------------------------------
+Third-party material
+
+The terms above do not apply to third-party material in this repository, which
+remains under its own license, including:
+
+- The Dynamixel SDK in python/ and the ROBOTIS code in
+  sync_midpoint_control.py: Apache License 2.0 (see python/LICENSE.txt).
+- Fingertip files from or based on the LEAP Hand, including the
+  Fingertips_Merged_from_LEAP folder, finger_tip.stp and
+  finger_tip_leap.SLDPRT: CC BY-NC-SA, from the LEAP Hand project
+  (https://github.com/leap-hand/LEAP_Hand_API).
